@@ -92,7 +92,7 @@ crag:
 crawling:
   max_depth: 3
   delay_seconds: 2.0
-  max_pages: 100
+  max_pages: 50
 
 # ============================================================================
 # Paths (relative to project root)

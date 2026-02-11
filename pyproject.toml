@@ -48,6 +48,8 @@ dependencies = [
     "langchain-community>=0.0.20",
     "langchain-openai>=0.0.5",
     "langchain-text-splitters>=0.2.0",
+    "langchain-qdrant>=0.1.0",
+    "qdrant-client>=1.7.0",
     
     # Web Crawling and Content Extraction
     "playwright>=1.40.0",
@@ -58,6 +60,7 @@ dependencies = [
     
     # Vector Store and Semantic Search
     "chromadb>=0.4.22",
+    "fastembed>=0.2.0",
     "sentence-transformers>=2.3.1",
     
     # Text Processing and Tokenization

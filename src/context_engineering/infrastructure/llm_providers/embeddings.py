@@ -70,8 +70,9 @@ def get_default_embeddings(
     else:
         use_model = get_embedding_model(provider=use_provider, tier=tier)
     
-    # Strip provider prefix if present (embeddings use bare model name)
-    if "/" in use_model:
+    # Strip provider prefix ONLY if NOT using OpenRouter 
+    # (OpenRouter NEEDS the prefix like 'openai/text-embedding-3-large')
+    if use_provider != "openrouter" and "/" in use_model:
         use_model = use_model.split("/")[-1]
     
     # Get API key
@@ -87,11 +88,17 @@ def get_default_embeddings(
     # Configure based on provider
     if use_provider == "openrouter":
         # OpenRouter embeddings (uses OpenAI-compatible API)
+        # Note: We add headers recommended by OpenRouter
         return OpenAIEmbeddings(
             model=use_model,
             openai_api_key=api_key,
             openai_api_base=OPENROUTER_BASE_URL,
             show_progress_bar=use_show_progress,
+            chunk_size=use_batch_size,  # Explicitly set batch size
+            default_headers={
+                "HTTP-Referer": "https://github.com/zuu-crew/context-engineering",
+                "X-Title": "Context Engineering RAG"
+            },
             **kwargs
         )
     else:
@@ -100,6 +107,7 @@ def get_default_embeddings(
             model=use_model,
             openai_api_key=api_key,
             show_progress_bar=use_show_progress,
+            chunk_size=use_batch_size,  # Explicitly set batch size
             **kwargs
         )
 

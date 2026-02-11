@@ -17,7 +17,7 @@ from .chunkers import (
     count_tokens
 )
 from .web_crawler import (
-    NawalokaWebCrawler
+    PrimeLandsWebCrawler
 )
 
 __all__ = [
@@ -31,5 +31,5 @@ __all__ = [
     "late_chunk_split",
     "count_tokens",
     # Crawling
-    "NawalokaWebCrawler"
+    "PrimeLandsWebCrawler"
 ]

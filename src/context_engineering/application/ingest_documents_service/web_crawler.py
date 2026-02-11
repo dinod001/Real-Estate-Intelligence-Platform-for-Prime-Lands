@@ -2,7 +2,7 @@
 Web crawler service for extracting content from websites.
 
 Provides:
-- NawalokaWebCrawler: Playwright-based async crawler for JS-rendered sites
+- PrimeLandsWebCrawler: Playwright-based async crawler for JS-rendered sites
 - Content extraction with BeautifulSoup
 - Markdown conversion with markdownify
 - Polite crawling with depth control and rate limiting
@@ -35,7 +35,7 @@ class PrimeLandsWebCrawler:
     - Polite crawling with configurable delays
     
     Usage:
-        crawler = NawalokaWebCrawler(
+        crawler = PrimeLandsWebCrawler(
             base_url="https://www.nawaloka.com",
             max_depth=3,
             exclude_patterns=["/login", "/admin"]

@@ -182,6 +182,20 @@ CRAG_CONFIDENCE_THRESHOLD = _get_nested(_CONFIG, "crag", "confidence_threshold",
 CRAG_EXPANDED_K = _get_nested(_CONFIG, "crag", "expanded_k", default=8)
 
 # ========================================
+# Billing / Cost Model (optional)
+# ========================================
+
+BILLING_RAG_QUERY_COST_USD = _get_nested(
+    _CONFIG, "billing", "rag_query_cost_usd", default=0.0020
+)
+BILLING_CRAG_EXTRA_COST_FACTOR = _get_nested(
+    _CONFIG, "billing", "crag_extra_cost_factor", default=1.30
+)
+BILLING_STORAGE_COST_PER_GB_MONTH_USD = _get_nested(
+    _CONFIG, "billing", "storage_cost_per_gb_month_usd", default=0.25
+)
+
+# ========================================
 # Crawling Configuration
 # ========================================
 

@@ -1,0 +1,65 @@
+
+general:
+  -  "What is PrimeLands and what services do you offer?"
+  -  "How long has PrimeLands been operating in the real estate market?"
+  -  "Where is PrimeLands located?"
+  -  "What makes PrimeLands different from other real estate companies?"
+  -  "How can I contact your team for more information?"
+
+services:
+  -  "What types of real estate services does PrimeLands provide?"
+  -  "Do you assist with buying and selling land?"
+  -  "Do you provide property valuation services?"
+  -  "Can PrimeLands help with legal documentation?"
+  -  "Do you offer consultation for first-time land buyers?"
+  -  "Are your services available for foreign investors?"
+  -  "Is there a service fee for property consultation?"
+
+lands:
+  -  "What areas do you currently have land available in?"
+  -  "How can I search for land by location or price?"
+  -  "Are the listed land prices negotiable?"
+  -  "How do I reserve a land plot?"
+  -  "Are all lands legally verified and clear of disputes?"
+  -  "Can I schedule a site visit before purchasing?"
+  -  "Do you provide survey plans and boundary details?"
+
+property_details:
+  -  "What information is included in each property listing?"
+  -  "Are property sizes listed in perches, acres, or square feet?"
+  -  "Can I request additional photos or videos?"
+  -  "Are there any restrictions on land usage?"
+  -  "Is infrastructure such as water and electricity available?"
+
+pricing_payment:
+  -  "What payment methods do you accept?"
+  -  "Do you offer installment payment plans?"
+  -  "Are there additional taxes or hidden charges?"
+  -  "How is the total cost of the land calculated?"
+  -  "Can I get assistance with bank loans?"
+
+legal_documentation:
+  -  "What documents are required to purchase land?"
+  -  "How long does the ownership transfer process take?"
+  -  "Do you provide legal assistance during the transaction?"
+  -  "How can I verify the land title?"
+  -  "Will I receive the original deed after purchase?"
+
+financing:
+  -  "Do you partner with banks for home or land loans?"
+  -  "What are the requirements to apply for financing?"
+  -  "How long does loan approval usually take?"
+  -  "Can foreigners apply for financing?"
+
+contact_support:
+  -  "What are your business hours?"
+  -  "How quickly can I expect a response to my inquiry?"
+  -  "Do you offer online chat support?"
+  -  "Can I request a callback from an agent?"
+  -  "Where are your offices located?"
+
+after_sale_support:
+  -  "Do you provide after-sale customer support?"
+  -  "Can I resell my land through PrimeLands?"
+  -  "Do you assist with future development planning?"
+  -  "Will you help with documentation after purchase?"
